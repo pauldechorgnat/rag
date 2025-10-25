@@ -1,0 +1,6 @@
+raw-data/raw-data.json
+raw-data/chunks.json
+embeddings/*.json
+.pytest_cache
+__pycache__
+.ipynb_checkpoints
